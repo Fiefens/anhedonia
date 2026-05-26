@@ -1,0 +1,184 @@
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\spritesheet.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.exe
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.deps.json
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.runtimeconfig.json
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.pdb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\MonoGame.Framework.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\linux-x64\native\libopenal.so.1
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\osx\native\libSDL2.dylib
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\osx\native\libopenal.1.dylib
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x64\native\soft_oal.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x86\native\SDL2.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x86\native\soft_oal.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.AssemblyReference.cache
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.AssemblyInfoInputs.cache
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.AssemblyInfo.cs
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.CoreCompileInputs.cache
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.Up2Date
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\refint\anhedonia.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.pdb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.genruntimeconfig.cache
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\obj\Debug\net6.0\ref\anhedonia.dll
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\awesomebucket.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\bill.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\bkg.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\depressing_left.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\depressing_right.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\emotional_left.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\emotional_right.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\family.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\list.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\mail.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\medicine.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\older.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\organs.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\others.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\pragmatic_left.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\pragmatic_right.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\recording.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\symptoms.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\tests.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\tile.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\data.txt
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\escapingthereality.ogg
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\escapingthereality.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\imlost.ogg
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\imlost.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\poisoned.ogg
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\poisoned.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\shibafont.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\title.xnb
+C:\Users\maxpi\source\repos\anhedonia\anhedonia\bin\Debug\net6.0\Content\letter.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\data.txt
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\awesomebucket.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\bill.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\bkg.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\depressing_left.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\depressing_right.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\emotional_left.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\emotional_right.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\escapingthereality.ogg
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\escapingthereality.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\family.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\imlost.ogg
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\imlost.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\letter.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\list.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\mail.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\medicine.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\older.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\organs.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\others.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\poisoned.ogg
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\poisoned.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\pragmatic_left.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\pragmatic_right.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\recording.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\shibafont.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\spritesheet.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\symptoms.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\tests.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\tile.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\title.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.exe
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.deps.json
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.runtimeconfig.json
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.pdb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\MonoGame.Framework.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\linux-x64\native\libopenal.so.1
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\osx\native\libSDL2.dylib
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\osx\native\libopenal.1.dylib
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x64\native\soft_oal.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x86\native\SDL2.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x86\native\soft_oal.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.AssemblyReference.cache
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.AssemblyInfoInputs.cache
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.AssemblyInfo.cs
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.CoreCompileInputs.cache
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.Up2Date
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\refint\anhedonia.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.pdb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.genruntimeconfig.cache
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\obj\Debug\net6.0\ref\anhedonia.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\bullet_pattern.json
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\part2.json
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\part3.json
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\patt1.json
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\lauf.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\hurt.xnb
+C:\Users\maxpi\OneDrive\Desktop\anhedonia\anhedonia\bin\Debug\net6.0\Content\disrupt.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\bullet_pattern.json
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\part2.json
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\part3.json
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\patt1.json
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\data.txt
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\awesomebucket.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\bill.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\bkg.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\depressing_left.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\depressing_right.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\disrupt.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\emotional_left.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\emotional_right.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\escapingthereality.ogg
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\escapingthereality.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\family.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\hurt.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\imlost.ogg
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\imlost.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\lauf.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\letter.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\list.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\mail.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\medicine.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\older.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\organs.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\others.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\poisoned.ogg
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\poisoned.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\pragmatic_left.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\pragmatic_right.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\recording.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\shibafont.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\spritesheet.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\symptoms.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\tests.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\tile.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Content\title.xnb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.exe
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.deps.json
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.runtimeconfig.json
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\anhedonia.pdb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\MonoGame.Framework.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\linux-x64\native\libSDL2-2.0.so.0
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\linux-x64\native\libopenal.so.1
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\osx\native\libSDL2.dylib
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\osx\native\libopenal.1.dylib
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x64\native\SDL2.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x64\native\soft_oal.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x86\native\SDL2.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\bin\Debug\net6.0\runtimes\win-x86\native\soft_oal.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.AssemblyReference.cache
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.AssemblyInfoInputs.cache
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.AssemblyInfo.cs
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.CoreCompileInputs.cache
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.csproj.Up2Date
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\refint\anhedonia.dll
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.pdb
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\anhedonia.genruntimeconfig.cache
+C:\Users\maxpi\OneDrive\Desktop\Random Folders\anhedonia\anhedonia\obj\Debug\net6.0\ref\anhedonia.dll

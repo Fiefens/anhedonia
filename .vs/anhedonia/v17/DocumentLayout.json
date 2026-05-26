@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\game1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\icosahedron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\icosahedron.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\bullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\bullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\content\\shibafont.spritefont||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\content\\shibafont.spritefont||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\content\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\content\\data.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\entity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|c:\\users\\maxpi\\onedrive\\desktop\\random folders\\anhedonia\\anhedonia\\content\\spritesheet.png||{58961B49-13E0-48C0-9258-13CBC4D40279}",
+      "RelativeMoniker": "D:0:0:{AB762F4E-D14C-4B67-8EA5-AC182788D722}|anhedonia\\anhedonia.csproj|solutionrelative:anhedonia\\content\\spritesheet.png||{58961B49-13E0-48C0-9258-13CBC4D40279}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 1259,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Game1.cs",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Game1.cs",
+              "RelativeDocumentMoniker": "anhedonia\\Game1.cs",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Game1.cs",
+              "RelativeToolTip": "anhedonia\\Game1.cs",
+              "ViewState": "AQIAAPAEAAAAAAAAAAAwwAcFAABUAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:38:57.158Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Icosahedron.cs",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Icosahedron.cs",
+              "RelativeDocumentMoniker": "anhedonia\\Icosahedron.cs",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Icosahedron.cs",
+              "RelativeToolTip": "anhedonia\\Icosahedron.cs",
+              "ViewState": "AQIAAFIAAAAAAAAAAAAYwFYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T01:35:09.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "data.txt",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Content\\data.txt",
+              "RelativeDocumentMoniker": "anhedonia\\Content\\data.txt",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Content\\data.txt",
+              "RelativeToolTip": "anhedonia\\Content\\data.txt",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-07-13T03:12:50.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "shibafont.spritefont",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Content\\shibafont.spritefont",
+              "RelativeDocumentMoniker": "anhedonia\\Content\\shibafont.spritefont",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Content\\shibafont.spritefont",
+              "RelativeToolTip": "anhedonia\\Content\\shibafont.spritefont",
+              "ViewState": "AQIAAAIAAAAAAAAAAAAxwBoAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-07-10T01:22:04.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BulletHell.cs",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\BulletHell.cs",
+              "RelativeDocumentMoniker": "anhedonia\\BulletHell.cs",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\BulletHell.cs",
+              "RelativeToolTip": "anhedonia\\BulletHell.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T14:12:05.753Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Entity.cs",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Entity.cs",
+              "RelativeDocumentMoniker": "anhedonia\\Entity.cs",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Entity.cs",
+              "RelativeToolTip": "anhedonia\\Entity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-10T00:02:14.557Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Player.cs",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Player.cs",
+              "RelativeDocumentMoniker": "anhedonia\\Player.cs",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Player.cs",
+              "RelativeToolTip": "anhedonia\\Player.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA8AAAAdAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-07-09T22:41:35.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "spritesheet.png",
+              "DocumentMoniker": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Content\\spritesheet.png",
+              "RelativeDocumentMoniker": "anhedonia\\Content\\spritesheet.png",
+              "ToolTip": "C:\\Users\\maxpi\\OneDrive\\Desktop\\Random Folders\\anhedonia\\anhedonia\\Content\\spritesheet.png",
+              "RelativeToolTip": "anhedonia\\Content\\spritesheet.png",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001533|",
+              "WhenOpened": "2025-07-09T22:44:44.484Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

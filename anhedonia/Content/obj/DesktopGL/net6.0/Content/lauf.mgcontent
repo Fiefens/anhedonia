@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/lauf.wav</SourceFile>
+  <SourceTime>2025-07-10T15:51:09.9930812-05:00</SourceTime>
+  <DestFile>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/bin/DesktopGL/Content/lauf.xnb</DestFile>
+  <DestTime>2025-10-30T21:41:39.057697-05:00</DestTime>
+  <Importer>WavImporter</Importer>
+  <ImporterTime>2022-07-26T06:44:56-05:00</ImporterTime>
+  <Processor>SoundEffectProcessor</Processor>
+  <ProcessorTime>2022-07-26T06:44:56-05:00</ProcessorTime>
+  <Parameters>
+    <Key>Quality</Key>
+    <Value>Best</Value>
+  </Parameters>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

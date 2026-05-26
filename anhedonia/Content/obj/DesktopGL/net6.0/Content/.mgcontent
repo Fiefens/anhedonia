@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<SourceFileCollection xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Profile>Reach</Profile>
+  <Platform>DesktopGL</Platform>
+  <Config />
+  <SourceFiles>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/awesomebucket.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/bill.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/bkg.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/depressing_left.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/depressing_right.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/disrupt.wav</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/emotional_left.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/emotional_right.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/escapingthereality.mp3</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/family.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/hurt.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/imlost.mp3</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/lauf.wav</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/letter.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/list.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/mail.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/medicine.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/older.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/organs.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/others.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/poisoned.mp3</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/pragmatic_left.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/pragmatic_right.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/recording.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/shibafont.spritefont</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/spritesheet.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/symptoms.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/tests.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/tile.png</File>
+    <File>C:/Users/maxpi/OneDrive/Desktop/Random Folders/anhedonia/anhedonia/Content/title.png</File>
+  </SourceFiles>
+  <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+  </DestFiles>
+</SourceFileCollection>
